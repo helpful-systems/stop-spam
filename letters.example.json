@@ -1,0 +1,19 @@
+{
+  "date": "January 5, 2027",
+  "return_address": ["Alex Rivera", "123 Main St", "Springfield, ST 12345-6789"],
+  "household_address_one_line": "123 Main St, Springfield, ST 12345-6789",
+  "household_names": "Alex Rivera, Sam Rivera (also Samantha Rivera), and \"Current Resident\"",
+  "signer_name": "Alex Rivera",
+  "signer_note": "for the household at 123 Main St",
+  "letters": [
+    {"name": "Example Coupon Mailer", "kind": "house",
+     "to": ["Example Coupon Co.", "Attn: Mailing List Removal", "100 Sample Ave", "Anytown, ST 00001"]},
+    {"name": "Example Bank", "kind": "credit",
+     "to": ["Example Bank, N.A.", "Attn: Marketing Opt-Out", "P.O. Box 0000", "Anytown, ST 00002"]},
+    {"name": "Example Museum", "kind": "org",
+     "to": ["Example Museum", "Attn: Mailing List Removal", "1 Museum Way", "Anytown, ST 00003"]},
+    {"name": "Example Credit Union (former resident)", "kind": "former", "former_name": "Jordan Smith",
+     "to": ["Example Credit Union", "Attn: Member Records", "5 Records Rd", "Anytown, ST 00004"]}
+  ],
+  "extra_pages": []
+}
